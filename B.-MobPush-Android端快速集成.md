@@ -5,7 +5,7 @@
 ## 配置gradle
 1. 打开项目根目录的build.gradle，在buildscrip–>dependencies 模块下面添加  classpath ‘com.mob.sdk:MobSDK:+’，如下：
 
-`
+`java
 
 buildscript {
     repositories {
@@ -21,7 +21,8 @@ buildscript {
 
 2. 在使用MobPush模块的build.gradle中，添加MobSDK插件和扩展，如下：
 
-`
+`java
+
 // 添加插件
 apply plugin: 'com.mob.sdk'
  
@@ -57,7 +58,8 @@ MobPush {
 
 ## 混淆设置
 
-`
+`java
+
 -keep class com.mob.**{*;}
 -dontwarn com.mob.**
 
