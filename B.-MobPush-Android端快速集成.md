@@ -4,7 +4,9 @@
 
 ## 配置gradle
 1. 打开项目根目录的build.gradle，在buildscrip–>dependencies 模块下面添加  classpath ‘com.mob.sdk:MobSDK:+’，如下：
+
 `
+
 buildscript {
     repositories {
         jcenter()
@@ -14,8 +16,11 @@ buildscript {
         classpath 'com.mob.sdk:MobSDK:+'
     }
 }
+
 `
+
 2. 在使用MobPush模块的build.gradle中，添加MobSDK插件和扩展，如下：
+
 `
 // 添加插件
 apply plugin: 'com.mob.sdk'
@@ -47,8 +52,11 @@ MobPush {
         }
     }
 }
+
 `
+
 ## 混淆设置
+
 `
 -keep class com.mob.**{*;}
 -dontwarn com.mob.**
@@ -62,7 +70,9 @@ MobPush {
 -dontwarn com.meizu.**
 -dontwarn com.xiaomi.**
 -dontwarn android.os.SystemProperties
+
 `
+
 
 以上就是MobPush android 端的快速集成步骤了，简单易操作。如果想要了解MobPush一些客户端API调用，可参考Sample，示例的github开源地址：
 https://github.com/MobClub/MobPush-for-Android
