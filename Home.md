@@ -1,1 +1,1 @@
-Welcome to the MobPush-for-Android wiki!
+快速集成：[A.-Mob官网后台厂商配置](https://github.com/MobClub/MobPush-for-Android/wiki/A.-Mob%E5%AE%98%E7%BD%91%E5%90%8E%E5%8F%B0%E5%8E%82%E5%95%86%E9%85%8D%E7%BD%AE)
