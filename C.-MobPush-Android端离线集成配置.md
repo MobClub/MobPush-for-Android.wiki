@@ -216,11 +216,11 @@ permission android:name="包名.permission.C2D_MESSAGE" />
    </intent-filter>
 </service>
  
-<!—添加OPPO appkey和appsecret -->
+<!—添加OPPO appKey和appSecret -->
 <meta-data
    android:name="com.mob.push.oppo.appkey"
-   android:value="OPPO的AppKey" />
+   android:value="OPPO的appKey" />
 <meta-data
    android:name="com.mob.push.oppo.appsecret"
-   android:value="OPPO的AppSecret" />
+   android:value="OPPO的appSecret" />
 ```
