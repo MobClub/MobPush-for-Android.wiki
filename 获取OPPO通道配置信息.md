@@ -18,8 +18,12 @@
 ## 三、 开通PUSH服务
 1. 进入应用详情页，点击“移动服务”
 
-2. 在产品服务列表中选择“消息服务”
+![](img/oppo_1.png)
 
-3. 选择需要开通消息推送服务的应用，点击立即开通
+2. 在产品服务列表中选择“消息服务”, 并点击立即开通
 
-4. 审核通过后，会多出一个AppMaster信息，然后把AppId、AppKey、AppSecret、AppMaster填写到Mob官网后台的OPPO通道厂商配置中即可
+![](img/oppo_2.png)
+
+3. 审核通过后，会多出一个AppMaster信息，然后把AppId、AppKey、AppSecret、AppMaster填写到Mob官网后台的OPPO通道厂商配置中即可
+
+![](img/oppo_3.png)
