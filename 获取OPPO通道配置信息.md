@@ -22,4 +22,4 @@
 
 3. 选择需要开通消息推送服务的应用，点击立即开通
 
-4. 审核通过后，会有AppId、AppKey、AppSecret、AppMaster这几个信息，把这几个填写到Mob官网后台的OPPO通道厂商配置中即可
+4. 审核通过后，会多出一个AppMaster信息，然后把AppId、AppKey、AppSecret、AppMaster填写到Mob官网后台的OPPO通道厂商配置中即可
