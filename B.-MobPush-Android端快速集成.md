@@ -51,6 +51,12 @@ MobPush {
             appId "小米的appid"
             appKey "小米的appkey"
         }
+
+        //OPPO推送配置信息
+        OPPO {
+            appKey "OPPO的appKey"
+            appSecret "OPPO的appSecret"
+        }
     }
 }
 
