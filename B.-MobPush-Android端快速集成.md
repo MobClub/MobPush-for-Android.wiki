@@ -72,12 +72,18 @@ MobPush {
 -keep class com.huawei.**{*;}
 -keep class com.meizu.**{*;}
 -keep class com.xiaomi.**{*;}
+-keep class com.coloros.** {*;}
 -keep class android.os.SystemProperties
+-keep class com.google.** {*;}
+-keep class org.apache.thrift.**{*;}
  
 -dontwarn com.huawei.**
 -dontwarn com.meizu.**
 -dontwarn com.xiaomi.**
+-dontwarn com.coloros.**
 -dontwarn android.os.SystemProperties
+-dontwarn com.google.**
+-dontwarn org.apache.thrift.**
 
 ```
 
