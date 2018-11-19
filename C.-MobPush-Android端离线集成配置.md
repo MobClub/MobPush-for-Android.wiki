@@ -198,3 +198,30 @@ permission android:name="包名.permission.C2D_MESSAGE" />
      android:name="com.mob.push.meizu.appkey"
      android:value="魅族AppKey" />
 ```
+
+### OPPO推送配置
+1. OPPO推送依赖包
+
+下载OPPO离线jar包集成：[点击下载](https://open.oppomobile.com/wiki/doc#id=10201)
+
+2. 配置清单文件
+```
+<!--OPPO 推送权限 -->
+<uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+ 
+<!—注册OPPO推送服务 -->
+<service
+   android:name="com.mob.pushsdk.plugins.oppo.PushOppoReceiver"     android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
+    <intent-filter>
+     <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+    </intent-filter>
+</service>
+ 
+<!—添加OPPO appkey和appsecret -->
+<meta-data
+   android:name="com.mob.push.oppo.appkey"
+   android:value="您的key" />
+<meta-data
+   android:name="com.mob.push.oppo.appsecret"
+   android:value="您的secret" />
+```
