@@ -209,17 +209,18 @@ permission android:name="包名.permission.C2D_MESSAGE" />
  
 <!—注册OPPO推送服务 -->
 <service
-   android:name="com.mob.pushsdk.plugins.oppo.PushOppoReceiver"     android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
-    <intent-filter>
-     <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
-    </intent-filter>
+   android:name="com.mob.pushsdk.plugins.oppo.PushOppoReceiver"
+   android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
+   <intent-filter>
+       <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+   </intent-filter>
 </service>
  
 <!—添加OPPO appkey和appsecret -->
 <meta-data
    android:name="com.mob.push.oppo.appkey"
-   android:value="您的key" />
+   android:value="OPPO的AppKey" />
 <meta-data
    android:name="com.mob.push.oppo.appsecret"
-   android:value="您的secret" />
+   android:value="OPPO的AppSecret" />
 ```
