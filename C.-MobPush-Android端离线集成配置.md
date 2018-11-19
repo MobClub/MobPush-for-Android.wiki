@@ -200,9 +200,7 @@ permission android:name="包名.permission.C2D_MESSAGE" />
 ```
 
 ### OPPO推送配置
-1. OPPO推送依赖包
-
-下载OPPO离线jar包集成：[点击下载](https://open.oppomobile.com/wiki/doc#id=10201)
+1. 下载OPPO离线jar包，并添加依赖：[点击下载](https://open.oppomobile.com/wiki/doc#id=10201)
 
 2. 配置清单文件
 ```
